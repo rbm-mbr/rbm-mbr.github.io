@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TVC-02 thrust-vector gimbal · Rayaan Minhas</title>
+<meta name="description" content="A two-axis gimbal that steers a model rocket motor with two micro servos, so the rocket balances on its own thrust like a launch vehicle. A flight computer reads an IMU and closes the loop.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://rbm-mbr.github.io/tvc-02/">
+<meta property="og:title" content="TVC-02 thrust-vector gimbal · Rayaan Minhas"><meta property="og:description" content="A two-axis gimbal that steers a model rocket motor with two micro servos, so the rocket balances on its own thrust like a launch vehicle. A flight computer reads an IMU and closes the loop.">
+<meta property="og:image" content="https://rbm-mbr.github.io/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<nav aria-label="Sections">
+  <a href="../">Rayaan Minhas</a>
+  <div><a href="../#projects">Projects</a><a class="x" href="../falcon-01/">FALCON-01</a><a class="x" href="../rotary/">Rotary</a><a href="../about/">About</a><a href="../#contact">Contact</a></div>
+</nav>
+<main>
+<section class="band ph1">
+  <p class="e c">Concept design · Rocketry</p>
+  <h1>TVC-02 thrust-vector gimbal</h1>
+  <p class="sub">Steering a model rocket on its own thrust.</p>
+  <div class="meta"><div>Status<b>Concept design</b></div><div>Area<b>Rocketry and control</b></div><div>Tools<b>Fusion 360, IMU, servos</b></div></div>
+  <figure class="fig anim"><svg viewBox="96 -6 470 266" aria-hidden="true">
+          <defs><linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9c4"/><stop offset=".35" stop-color="#ff5a1f"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></linearGradient></defs>
+          <rect x="150" y="-10" width="100" height="128" class="f1" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M150 64 L108 128 L150 118 Z M250 64 L292 128 L250 118 Z" class="f1" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          <ellipse cx="200" cy="112" rx="46" ry="9" class="fn sm" stroke-width="1.5"/>
+          <g id="tvM">
+            <path id="tvF" d="M181 198 Q200 256 219 198 Z" fill="url(#fl)"/>
+            <rect x="182" y="70" width="36" height="96" rx="5" class="f2" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M190 166 L178 198 L222 198 L210 166 Z" class="f2" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <circle cx="218" cy="92" r="3.5" class="fa"/>
+          </g>
+          <circle cx="200" cy="112" r="4.5" class="fa"/>
+          <rect x="262" y="56" width="26" height="18" rx="3" class="f1" stroke="currentColor" stroke-width="1.5"/>
+          <line id="tvR" x1="262" y1="66" x2="218" y2="92" class="sa" stroke-width="2.2"/>
+          <text x="296" y="70">Servo</text>
+          <g transform="translate(470 120)">
+            <circle r="100" class="fn sl"/><circle r="50" class="fn sl" stroke-dasharray="3 4"/>
+            <path d="M-108 0H108M0 -108V108" class="sl"/>
+            <polyline id="tvT" class="fn sa" stroke-width="1.6" opacity=".5"/>
+            <circle id="tvD" r="6" class="fa"/>
+            <text x="74" y="-80">±8°</text><text x="38" y="-38">4°</text>
+          </g>
+          <text id="tvO" class="k" x="380" y="252">Pitch 0.0° · Yaw 0.0°</text>
+        </svg></figure>
+</section>
+<section class="band" style="padding-top:clamp(28px,4vw,48px)">
+  <div class="body"><p>A two-axis gimbal that steers a model rocket motor with two micro servos, so the rocket balances on its own thrust like a launch vehicle. A flight computer reads an IMU and closes the loop.</p><h2>Design targets</h2><ul class="pts"><li>±8° of travel on each axis</li><li>Two micro servos on pushrods</li><li>IMU feedback to a flight computer</li></ul><h2>Next steps</h2><ol class="steps2"><li>Size the servos against motor thrust and gimbal inertia</li><li>Model the two gimbal rings and pushrod geometry in CAD</li><li>Bench-test on a static thrust stand before any flight</li></ol><p class="note">This is a concept design. The figures above are targets I'm designing to, not test results.</p></div>
+  
+  <div class="pager"><a href="../rotary/"><small>Previous</small>Wankel rotary study</a><a href="../nose-gear/"><small>Next</small>Nose gear retraction</a></div>
+</section>
+</main>
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <ol>
+      <li>The FALCON-01 model and drawings on this site are simplified illustrations made for the site, not the original CAD files.</li>
+      <li>Projects marked concept design are designs in progress; figures shown are design targets, not test results.</li>
+      <li>The bar-speed trace and the Euler plot are computed live from sample values (Euler: k = 10, c = 0.6, m = 1).</li>
+    </ol>
+    <div class="fb2"><span>© 2026 Rayaan Minhas</span><span><a href="../">Home</a> · <a href="../about/">About</a> · <a href="https://www.linkedin.com/in/rayaanminhas" target="_blank" rel="noopener">LinkedIn</a></span></div>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

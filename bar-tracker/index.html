@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bar-velocity tracker · Rayaan Minhas</title>
+<meta name="description" content="A clip-on barbell sensor that measures how fast every rep moves and calls the set when speed drops too far, before form goes. Bluetooth to a phone, in a case built to survive a dropped bar.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://rbm-mbr.github.io/bar-tracker/">
+<meta property="og:title" content="Bar-velocity tracker · Rayaan Minhas"><meta property="og:description" content="A clip-on barbell sensor that measures how fast every rep moves and calls the set when speed drops too far, before form goes. Bluetooth to a phone, in a case built to survive a dropped bar.">
+<meta property="og:image" content="https://rbm-mbr.github.io/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<nav aria-label="Sections">
+  <a href="../">Rayaan Minhas</a>
+  <div><a href="../#projects">Projects</a><a class="x" href="../falcon-01/">FALCON-01</a><a class="x" href="../rotary/">Rotary</a><a href="../about/">About</a><a href="../#contact">Contact</a></div>
+</nav>
+<main>
+<section class="band ph1">
+  <p class="e c">Concept design · Gym tech</p>
+  <h1>Bar-velocity tracker</h1>
+  <p class="sub">Know when to end the set, before form goes.</p>
+  <div class="meta"><div>Status<b>Concept design</b></div><div>Area<b>Embedded and gym tech</b></div><div>Tools<b>IMU, Bluetooth LE, CAD</b></div></div>
+  <figure class="fig anim"><svg viewBox="0 0 300 240" aria-hidden="true">
+          <g id="bvB" transform="translate(10 70)">
+            <line x1="0" y1="0" x2="128" y2="0" class="sm" stroke-width="7" stroke-linecap="round"/>
+            <rect x="52" y="-56" width="16" height="112" rx="3" class="f2" stroke="currentColor" stroke-width="1.5"/>
+            <rect x="72" y="-40" width="12" height="80" rx="3" class="f2" stroke="currentColor" stroke-width="1.5"/>
+            <rect x="90" y="-11" width="8" height="22" rx="2" class="fm"/>
+            <rect x="124" y="-12" width="24" height="24" rx="5" class="fa" stroke="currentColor" stroke-width="1.2"/>
+            <circle id="bvL" cx="136" cy="0" r="2.6" fill="#fff"/>
+          </g>
+          <line x1="164" y1="115" x2="296" y2="115" class="sl"/><line x1="164" y1="52" x2="164" y2="196" class="sl"/>
+          <polyline id="bvT" class="fn sa" stroke-width="2"/>
+          <text x="164" y="42">Bar speed, simulated</text>
+          <text id="bvO" class="k" x="164" y="216">Rep 1</text>
+          <text id="bvW" x="164" y="234" style="fill:var(--acc)"></text>
+        </svg></figure>
+</section>
+<section class="band" style="padding-top:clamp(28px,4vw,48px)">
+  <div class="body"><p>A clip-on barbell sensor that measures how fast every rep moves and calls the set when speed drops too far, before form goes. Bluetooth to a phone, in a case built to survive a dropped bar.</p><h2>Design targets</h2><ul class="pts"><li>Measures speed on every rep</li><li>Flags the set when rep speed drops 20%</li><li>Bluetooth to a phone</li></ul><h2>Next steps</h2><ol class="steps2"><li>Choose an IMU and test it on a barbell</li><li>Write the rep-detection logic</li><li>Design and drop-test the enclosure</li></ol><p class="note">This is a concept design. The figures above are targets I'm designing to, not test results.</p></div>
+  
+  <div class="pager"><a href="../rotary-uav/"><small>Previous</small>Rotary-powered UAV</a><a href="../privacy-display/"><small>Next</small>Privacy display</a></div>
+</section>
+</main>
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <ol>
+      <li>The FALCON-01 model and drawings on this site are simplified illustrations made for the site, not the original CAD files.</li>
+      <li>Projects marked concept design are designs in progress; figures shown are design targets, not test results.</li>
+      <li>The bar-speed trace and the Euler plot are computed live from sample values (Euler: k = 10, c = 0.6, m = 1).</li>
+    </ol>
+    <div class="fb2"><span>© 2026 Rayaan Minhas</span><span><a href="../">Home</a> · <a href="../about/">About</a> · <a href="https://www.linkedin.com/in/rayaanminhas" target="_blank" rel="noopener">LinkedIn</a></span></div>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

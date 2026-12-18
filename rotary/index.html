@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wankel rotary study · Rayaan Minhas</title>
+<meta name="description" content="A Wankel rotary trade study with thermal FEA in Python and an Onshape FeatureScript model of the Mazda 13B housing.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://rbm-mbr.github.io/rotary/">
+<meta property="og:title" content="Wankel rotary study · Rayaan Minhas"><meta property="og:description" content="A Wankel rotary trade study with thermal FEA in Python and an Onshape FeatureScript model of the Mazda 13B housing.">
+<meta property="og:image" content="https://rbm-mbr.github.io/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<nav aria-label="Sections">
+  <a href="../">Rayaan Minhas</a>
+  <div><a href="../#projects">Projects</a><a class="x" href="../falcon-01/">FALCON-01</a><a class="x" href="../rotary/">Rotary</a><a href="../about/">About</a><a href="../#contact">Contact</a></div>
+</nav>
+<main>
+<section class="band ph1" id="rotary" style="text-align:center">
+  <p class="e">Trade study · Python FEA · Onshape FeatureScript</p>
+  <h1>Wankel rotary study</h1>
+  <p class="sub">An Onshape model of the Mazda 13B housing, generated from its own equations.</p>
+  <div class="meta"><div>Tools<b>Onshape, Python</b></div><div>Analysis<b>Thermal FEA</b></div><div>Housing<b>Mazda 13B</b></div></div>
+  <figure class="rf" style="margin-bottom:0">
+      <canvas id="wk" role="img" aria-label="Animated Wankel rotary engine: a triangular rotor turning inside an epitrochoid housing, labelled intake, compression, power and exhaust."></canvas>
+      <div class="rc">
+        <button class="rb2" id="wkP" aria-pressed="true">Pause</button>
+        <label for="wkA">Shaft <input type="range" id="wkA" min="0" max="1080" step="1" value="0"></label>
+        <span>Shaft <output id="wkS">0°</output> · Rotor <output id="wkR">0°</output></span>
+      </div>
+    </figure>
+</section>
+<section class="band" style="padding-top:clamp(28px,4vw,48px)">
+  <div class="body">
+    <p>My trade study looks at the Wankel rotary as an engineering package, including thermal finite element analysis I wrote in Python with NumPy, SciPy and scikit-fem. Alongside it, I built an interactive Onshape model of the Mazda 13B housing in custom FeatureScript, generated straight from the epitrochoid geometry instead of sketched by hand.</p>
+  </div>
+  <div class="rk">
+      <div><b>Equations, not sketches.</b><p class="eq"><i>x</i> = <i>e</i> cos 3<i>t</i> + <i>R</i> cos <i>t</i><br><i>y</i> = <i>e</i> sin 3<i>t</i> + <i>R</i> sin <i>t</i></p><p>13B: R = 105 mm, e = 15 mm.</p></div>
+      <div><b>Thermal FEA in Python.</b><p>The trade study includes thermal finite element analysis I wrote with NumPy, SciPy and scikit-fem.</p></div>
+      <div><b>One pulse per shaft turn.</b><p>The rotor turns once for every three shaft turns, and each of its three faces fires once per rotor turn.</p></div>
+    </div>
+  
+  <div class="pager"><a href="../falcon-01/"><small>Previous</small>FALCON-01</a><a href="../tvc-02/"><small>Next</small>TVC-02 thrust-vector gimbal</a></div>
+</section>
+</main>
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <ol>
+      <li>The FALCON-01 model and drawings on this site are simplified illustrations made for the site, not the original CAD files.</li>
+      <li>Projects marked concept design are designs in progress; figures shown are design targets, not test results.</li>
+      <li>The bar-speed trace and the Euler plot are computed live from sample values (Euler: k = 10, c = 0.6, m = 1).</li>
+    </ol>
+    <div class="fb2"><span>© 2026 Rayaan Minhas</span><span><a href="../">Home</a> · <a href="../about/">About</a> · <a href="https://www.linkedin.com/in/rayaanminhas" target="_blank" rel="noopener">LinkedIn</a></span></div>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

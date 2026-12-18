@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FALCON-01 · Rayaan Minhas</title>
+<meta name="description" content="A folding five-inch quadcopter built as a full Fusion 360 assembly, with revolute arms, slider locking pins and interference-checked poses.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://rbm-mbr.github.io/falcon-01/">
+<meta property="og:title" content="FALCON-01 · Rayaan Minhas"><meta property="og:description" content="A folding five-inch quadcopter built as a full Fusion 360 assembly, with revolute arms, slider locking pins and interference-checked poses.">
+<meta property="og:image" content="https://rbm-mbr.github.io/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<nav aria-label="Sections">
+  <a href="../">Rayaan Minhas</a>
+  <div><a href="../#projects">Projects</a><a class="x" href="../falcon-01/">FALCON-01</a><a class="x" href="../rotary/">Rotary</a><a href="../about/">About</a><a href="../#contact">Contact</a></div>
+</nav>
+<main>
+<section class="band ph1">
+  <p class="e c">Featured project · Fusion 360 · October 2026</p>
+  <h1>FALCON-01</h1>
+  <p class="sub">A five-inch-class folding quadcopter, built as a full Fusion 360 assembly.</p>
+  <div class="meta"><div>Joints<b>4 revolute, 4 slider</b></div><div>Poses checked<b>3</b></div><div>Tool<b>Fusion 360</b></div></div>
+  <p style="margin-top:22px"><a class="btn" href="../#story">Watch it fold</a></p>
+  <figure class="fig"><img src="../assets/falcon.jpg" alt="Illustrative 3D model of the FALCON-01 folding quadcopter"><figcaption>Simplified model drawn for this site, not the Fusion 360 file.</figcaption></figure>
+</section>
+<section class="band" style="padding-top:clamp(28px,4vw,48px)">
+  <div class="body">
+    <p>The brief I set myself: four arms that stow compactly for carrying, then return to exactly the same deployed position every time.</p>
+    <h2>What I modelled</h2>
+    <p>The central frame, hinged arms, retractable locking pins, housings, springs and release controls. The arms run on revolute joints and the pins on slider joints, set up once and mirrored to all four arms. Partway through I hit an interference problem between parts and reworked the geometry until the checks came back clean.</p>
+    <div class="nums3"><div><b>4</b>revolute joints, one per arm</div><div><b>4</b>slider joints for the locking pins</div><div><b>3</b>poses passed interference checks</div></div>
+    <h2>The pin fit</h2>
+    <p>A 3.0 mm pin runs in a 3.2 mm guide and seats in a 3.4 mm receiving feature. The retracted-lock pose was checked at the −2.0 mm slider setting.</p>
+    <div class="bars">
+      <div class="bar"><span>Pin<small>⌀3.0 mm</small></span><i><b style="width:55.6%"></b></i></div>
+      <div class="bar"><span>Guide<small>⌀3.2 mm · 0.2 mm diametral clearance</small></span><i><b style="width:77.8%"></b></i></div>
+      <div class="bar h"><span>Receiving feature<small>⌀3.4 mm · 0.4 mm diametral clearance</small></span><i><b style="width:100%"></b></i></div>
+      <div class="axs"><span>2.5 mm</span><span>3.4 mm</span></div>
+    </div>
+    <h2>Checked in CAD</h2>
+    <ol class="steps2 ok"><li>Folded pose passes interference checks</li><li>Four-arm deployed pose passes</li><li>Retracted-lock pose passes at the −2.0 mm slider setting</li><li>Interference issue found mid-build and designed out</li></ol>
+    <h2>Not proven yet</h2>
+    <ol class="steps2"><li>Clearance through the full range of travel</li><li>Manufacturing fit of the 3.0, 3.2 and 3.4 mm features</li><li>Pin retention force</li><li>Arm and hinge strength</li><li>A physical build, then flight</li></ol>
+  </div>
+  
+  <div class="pager"><a href="../numerical-methods/"><small>Previous</small>Numerical methods</a><a href="../rotary/"><small>Next</small>Wankel rotary study</a></div>
+</section>
+</main>
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <ol>
+      <li>The FALCON-01 model and drawings on this site are simplified illustrations made for the site, not the original CAD files.</li>
+      <li>Projects marked concept design are designs in progress; figures shown are design targets, not test results.</li>
+      <li>The bar-speed trace and the Euler plot are computed live from sample values (Euler: k = 10, c = 0.6, m = 1).</li>
+    </ol>
+    <div class="fb2"><span>© 2026 Rayaan Minhas</span><span><a href="../">Home</a> · <a href="../about/">About</a> · <a href="https://www.linkedin.com/in/rayaanminhas" target="_blank" rel="noopener">LinkedIn</a></span></div>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>
